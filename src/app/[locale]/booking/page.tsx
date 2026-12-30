@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { siteConfig } from "@/lib/siteConfig";
 
@@ -27,6 +28,7 @@ export default async function BookingPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("BookingPage");
+  const labels = await getTranslations("ResourceLabels");
 
   const bookingUrl = siteConfig.googleCalendarBookingUrl;
   const paymentUrl = siteConfig.paymentLinkUrl;
@@ -42,6 +44,7 @@ export default async function BookingPage({
       </section>
 
       <div className="container-page py-16 sm:py-24">
+        <div className="mb-8 flex flex-wrap gap-3"><Link href="/intake" className="btn-secondary">{labels("Intake")}</Link><Link href="/cancellation-policy" className="btn-secondary">{labels("Cancellation")}</Link></div>
         <div className="grid gap-8 md:grid-cols-2">
           <div className="rounded-2xl border border-harbor-100 p-8">
             <h2 className="font-display text-xl font-semibold text-harbor-900">{t("bookingTitle")}</h2>

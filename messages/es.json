@@ -82,6 +82,11 @@
         "slug": "court-documentation",
         "name": "Documentación para la Corte y el DCF",
         "summary": "Notas de visita claras y objetivas e informes preparados para la corte de familia, gestores de casos del DCF y abogados en cada visita programada."
+      },
+      {
+        "slug": "safe-home-study",
+        "name": "Consultas de estudio del hogar S.A.F.E.",
+        "summary": "Conozca Structured Analysis Family Evaluation y solicite una revisión de su referencia en Jacksonville. Los estudios formales requieren cualificaciones verificadas, autorización y requisitos de referencia."
       }
     ]
   },
@@ -103,7 +108,7 @@
       },
       {
         "question": "¿Cómo empiezo con una referencia u orden de custodia?",
-        "answer": "Comuníquese con nosotros a través de nuestra información de contacto con su orden judicial, referencia del DCF, o solicitud privada, y le guiaremos a través del proceso de admisión, programación y requisitos de documentación."
+        "answer": "Contáctenos con una descripción general de su orden judicial, referencia del DCF o solicitud privada. Confirmaremos el proceso de admisión y el método seguro aprobado. No envíe expedientes confidenciales por correo ordinario."
       },
       {
         "question": "¿Qué pasa si una familia no puede pagar el costo total de los servicios de visitación?",
@@ -354,13 +359,244 @@
     "heroLabel": "Reservas y Pagos",
     "heroTitle": "Reserve una cita o realice un pago",
     "heroBody": "Las reservas y los pagos se manejan por separado a continuación — no necesita pagar para reservar una cita.",
-    "bookingTitle": "Reserve una Cita",
-    "bookingBody": "Elija un horario disponible directamente en nuestro calendario. Las citas se confirman automáticamente, sin necesidad de esperar una llamada.",
-    "bookingButton": "Reservar una Cita",
+    "bookingTitle": "Reservar admisión virtual",
+    "bookingBody": "Elija una cita de 30 minutos por Google Meet. Los datos se proporcionan después de reservar. Es una cita de admisión inicial, no una confirmación de servicios ni aceptación del caso.",
+    "bookingButton": "Reservar admisión virtual",
     "bookingNotConfiguredMessage": "La reserva en línea aún no está disponible. Llámenos o envíenos un correo electrónico para programar una cita.",
     "paymentTitle": "Realice un Pago",
-    "paymentBody": "Pague los servicios de forma segura en línea. Esto es independiente de la reserva — puede programar su cita primero y pagar cuando le convenga.",
+    "paymentBody": "Realice el pago según las condiciones acordadas. La reserva y el pago son independientes; no pague un estudio formal antes de confirmar autorización y tarifas.",
     "paymentButton": "Realizar un Pago",
     "paymentNotConfiguredMessage": "El pago en línea aún no está disponible. Llámenos o envíenos un correo electrónico para conocer las opciones de pago."
+  },
+  "ResourceLabels": {
+    "startIntake": "Iniciar admisión",
+    "bookVirtual": "Reservar admisión virtual",
+    "callTeam": "Llamar al equipo",
+    "contactTeam": "Contactar al equipo",
+    "officialResources": "Recursos oficiales y profesionales",
+    "nextSteps": "Información útil",
+    "HomeStudy": "Estudio del hogar S.A.F.E.",
+    "Intake": "Admisión y documentos",
+    "ExpandedFaq": "Preguntas frecuentes",
+    "StaffTraining": "Capacitación del personal",
+    "Cancellation": "Política de cancelación",
+    "booking": "Reservas y pagos",
+    "contactSafety": "Contáctenos para preguntas generales. No envíe expedientes ni información confidencial por correo electrónico ordinario."
+  },
+  "HomeStudy": {
+    "metaTitle": "Consultas de estudio del hogar S.A.F.E. | Jacksonville, Duval",
+    "metaDescription": "Información sobre SAFE, requisitos de estudios de hogares de acogida y adoptivos y admisión en Jacksonville, Florida.",
+    "eyebrow": "Consultas de estudio del hogar · Jacksonville",
+    "title": "Servicios de estudio del hogar S.A.F.E.",
+    "intro": "Structured Analysis Family Evaluation (SAFE) es un método estandarizado para comprender las fortalezas, necesidades y preparación de un futuro cuidador para ofrecer un hogar seguro y estable. Comience con una consulta para identificar los próximos pasos.",
+    "availability": "Solo consultas hasta confirmar la certificación del profesional y de un supervisor independiente, la autorización profesional o de agencia de Florida y la aceptación de la agencia remitente o el tribunal. No prometemos ni aceptamos pagos por un estudio SAFE formal antes de confirmar estas condiciones.",
+    "sections": [
+      {
+        "title": "¿Quién necesita un estudio?",
+        "body": "Puede solicitarse para acogimiento, adopción, cuidado por familiares o tutela. La agencia o tribunal determina la evaluación requerida. SAFE no es una evaluación de custodia ni garantiza la colocación ni reemplaza el estudio unificado de Florida cuando este es obligatorio."
+      },
+      {
+        "title": "Qué se evalúa",
+        "body": "La evaluación es individual y se centra en el niño. Según el caso puede incluir:",
+        "items": [
+          "Entrevistas sobre historia familiar, crianza, relaciones y redes de apoyo.",
+          "Seguridad del hogar, espacios para dormir, miembros del hogar y planes de cuidado.",
+          "Estabilidad económica, referencias, información médica y verificaciones de antecedentes y registros de maltrato requeridas.",
+          "Fortalezas, necesidades, riesgos relevantes y un informe para el destinatario autorizado."
+        ]
+      },
+      {
+        "title": "Cómo comenzar en el condado de Duval",
+        "body": "Indique el tipo de estudio y quién lo solicita sin enviar expedientes privados. Aclararemos la autoridad remitente, elegibilidad, alcance, costo estimado y documentos antes de contratar.",
+        "items": [
+          "Para acogimiento o dependencia en Duval y Nassau, consulte al encargado del caso o Family Support Services of North Florida, agencia comunitaria principal.",
+          "Para adopción privada, el artículo 63.092 de Florida determina quién puede realizar estudios preliminares. La certificación SAFE por sí sola no es autorización de Florida.",
+          "En algunas adopciones de familiares, padrastros o adultos el estudio puede no ser obligatorio salvo orden judicial. Consulte al abogado o agencia."
+        ]
+      },
+      {
+        "title": "Entrevistas, evaluación y reporte",
+        "body": "La admisión virtual ayuda a identificar la referencia y documentación. Las entrevistas presenciales, visitas al hogar, verificaciones y revisiones requeridas deben realizarse cuando corresponda. Reservar no garantiza un informe favorable."
+      },
+      {
+        "title": "Plazos, tarifas y confidencialidad",
+        "body": "Los plazos dependen del tipo de estudio, documentos, verificaciones, requisitos y disponibilidad. Según el artículo 63.092, un estudio preliminar favorable aplicable tiene vigencia de un año; para un menor identificado bajo custodia del DCF, existe un plazo legal de 30 días desde el inicio. Se proporcionará un alcance y estimación por escrito antes del servicio. La información se comparte solo cuando está autorizado o lo exige la ley."
+      }
+    ],
+    "notice": "Información educativa general; no es asesoramiento legal, una decisión de elegibilidad ni confirmación de aprobación del DCF o del tribunal."
+  },
+  "Intake": {
+    "metaTitle": "Admisión, documentos y citas virtuales | Jacksonville",
+    "metaDescription": "Inicie la admisión, prepare documentos y reserve una cita virtual por Google Meet en Jacksonville y Duval.",
+    "eyebrow": "Admisión de clientes",
+    "title": "Inicie su admisión a los servicios familiares",
+    "intro": "Sea por orden judicial, referencia del DCF, acuerdo privado o consulta de estudio del hogar, comience con una conversación privada antes de compartir documentación.",
+    "sections": [
+      {
+        "title": "1. Solicite instrucciones seguras para documentos",
+        "body": "Llame o envíe una consulta general. El equipo le indicará los documentos requeridos y un canal seguro aprobado para su caso. No adjunte órdenes judiciales, expedientes médicos, datos de menores, números de identificación ni registros financieros a correos ordinarios. Este sitio no tiene formulario público de carga."
+      },
+      {
+        "title": "2. Prepare los documentos",
+        "body": "Tenga a mano lo siguiente y proporcione solo aquello solicitado y legalmente autorizado:",
+        "items": [
+          "Orden judicial vigente, plan de crianza o referencia del DCF/agencia y restricciones relevantes.",
+          "Datos de contacto, método seguro de comunicación, disponibilidad y contacto autorizado del caso.",
+          "Para visitas/intercambios: instrucciones de seguridad, participantes autorizados y consentimientos o acuerdo requerido.",
+          "Para estudio del hogar: tipo de estudio, agencia remitente, información del hogar y lista de la agencia. Más adelante pueden solicitarse identificaciones, referencias, consentimientos o información médica/financiera."
+        ]
+      },
+      {
+        "title": "3. Reserve una cita virtual",
+        "body": "Elija una cita de 30 minutos en nuestro calendario de Google. Los datos de Google Meet se añaden después de reservar. Use un lugar y dispositivo privados. Indique su método seguro de contacto. Los cuidadores pueden tener citas separadas; no invite a otras personas ni grabe sin autorización."
+      },
+      {
+        "title": "4. Confirme los próximos pasos",
+        "body": "Antes de aceptar servicios revisaremos alcance, seguridad, instrucciones judiciales o de la agencia, documentos, costos y disponibilidad. Reservar confirma la cita, no la aceptación del caso, visitas, aprobación de estudio o colocación.",
+        "items": [
+          "Si no puede usar video de forma segura, llámenos para considerar alternativas.",
+          "Revise la política de cancelación y el acuerdo escrito antes de la cita."
+        ]
+      }
+    ],
+    "notice": "En peligro inmediato, llame al 911. Para sospecha de maltrato, abandono o negligencia infantil en Florida, llame al 1-800-962-2873. Este sitio no es un servicio de emergencia."
+  },
+  "ExpandedFaq": {
+    "metaTitle": "Preguntas frecuentes de servicios familiares | Jacksonville y Duval",
+    "metaDescription": "Respuestas sobre visitación supervisada, intercambio, SAFE, admisión, tarifas y seguridad.",
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Respuestas para familias y profesionales remitentes",
+    "intro": "Orientación práctica para visitación supervisada, intercambios y consultas de estudios del hogar en Jacksonville y el noreste de Florida.",
+    "sections": [],
+    "items": [
+      {
+        "question": "¿Ambos padres asisten a una sola admisión?",
+        "answer": "Cuando corresponde, organizamos conversaciones separadas para proteger seguridad y neutralidad, conforme a la referencia, orden judicial y restricciones."
+      },
+      {
+        "question": "¿Puedo reservar admisión virtual?",
+        "answer": "Sí. Nuestro calendario ofrece citas de 30 minutos por Google Meet. Se proporcionan los datos después de reservar. No equivale a una visita supervisada virtual ni sustituye evaluaciones presenciales requeridas."
+      },
+      {
+        "question": "¿Cómo entrego documentos?",
+        "answer": "Solicite instrucciones seguras específicas para su caso. No envíe expedientes confidenciales por correo ordinario ni formularios públicos. Personal autorizado confirmará lo requerido."
+      },
+      {
+        "question": "¿Qué llevo a una visita?",
+        "answer": "Solo artículos aprobados en el acuerdo y las instrucciones del tribunal o agencia. El equipo explicará llegada, visitantes, comida, regalos y reglas durante la admisión."
+      },
+      {
+        "question": "¿Puedo cambiar una visita ordenada por la corte?",
+        "answer": "Avise pronto. No podemos cambiar órdenes judiciales, restricciones de protección o requisitos del DCF; se requiere la autorización correspondiente."
+      },
+      {
+        "question": "¿Qué pasa si alguien llega tarde o cancela?",
+        "answer": "Avise cuanto antes, preferiblemente al menos 24 horas antes. Los cargos y cambios dependen del acuerdo escrito, motivo, aviso y requisitos de la corte o agencia. Consulte la política."
+      },
+      {
+        "question": "¿Quién recibe los informes?",
+        "answer": "Los registros se manejan conforme al acuerdo y la ley; pueden entregarse a destinatarios autorizados. La confidencialidad está sujeta a órdenes judiciales y deberes de denuncia."
+      },
+      {
+        "question": "¿Qué pasa si una visita deja de ser segura?",
+        "answer": "La seguridad es prioritaria. Podemos interrumpir, terminar o rechazar servicios si no pueden mantenerse la seguridad, bienestar infantil o requisitos judiciales, y notificar a las autoridades cuando corresponda."
+      },
+      {
+        "question": "¿Qué significa S.A.F.E.?",
+        "answer": "Structured Analysis Family Evaluation es la metodología de Consortium for Children para evaluar preparación y apoyos de cuidadores. No sustituye una evaluación de Florida sin aceptación de la autoridad."
+      },
+      {
+        "question": "¿Puedo solicitar SAFE en Jacksonville?",
+        "answer": "Puede hacer una consulta. Antes de aceptar un estudio formal deben verificarse el profesional y supervisor independiente certificados, autorización de Florida y requisitos de la entidad remitente. No se garantiza certificación ni aceptación."
+      },
+      {
+        "question": "¿Cuánto tarda un estudio?",
+        "answer": "Depende del tipo, entrevistas, evaluación, documentos, verificaciones y revisión. Consulte el plazo aplicable. Un estudio preliminar favorable que reúne los requisitos del artículo 63.092 de Florida tiene vigencia de un año."
+      },
+      {
+        "question": "¿Un estudio favorable garantiza colocación?",
+        "answer": "No. Es una parte del proceso. La autoridad correspondiente decide licencias, aprobación y colocación o adopción."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Solicite presupuesto escrito según tipo, duración, viaje, documentación y requisitos. No pague un estudio formal antes de confirmar autorización y términos."
+      },
+      {
+        "question": "¿Ofrecen accesibilidad o asistencia de idioma?",
+        "answer": "Indique idioma preferido, método seguro de comunicación y necesidades de adaptación. Discutiremos las opciones y requisitos antes de programar."
+      }
+    ],
+    "notice": "Información general, no asesoramiento legal. Prevalecen las órdenes judiciales, instrucciones del DCF y legislación aplicable."
+  },
+  "StaffTraining": {
+    "metaTitle": "Capacitación y estándares profesionales | Jacksonville",
+    "metaDescription": "Áreas de formación en visitación supervisada y práctica SAFE para Jacksonville y Duval.",
+    "eyebrow": "Seguridad y desarrollo profesional",
+    "title": "Capacitación del personal y estándares profesionales",
+    "intro": "Las familias merecen profesionales preparados para proteger la seguridad infantil, neutralidad y límites profesionales. Estas áreas orientan nuestra preparación del personal.",
+    "sections": [
+      {
+        "title": "Visitación supervisada e intercambios",
+        "body": "El marco se inspira en el Clearinghouse on Supervised Visitation de Florida y estándares profesionales. Verifique las exigencias aplicables del tribunal, contrato, aseguradora y agencia antes de asignar personal.",
+        "items": [
+          "Desarrollo infantil, trauma, dinámica familiar, sensibilidad cultural y accesibilidad.",
+          "Violencia doméstica, control coercitivo, maltrato, riesgo, desescalada y emergencias.",
+          "Neutralidad, límites, observación objetiva, documentación, confidencialidad y seguridad de expedientes.",
+          "Orientaciones separadas, llegada y salida seguras, interrupciones e incidentes.",
+          "Denuncia obligatoria de maltrato conforme al artículo 39.201 de Florida."
+        ]
+      },
+      {
+        "title": "Selección y preparación",
+        "body": "Se recomienda verificar identidad, cualificaciones y antecedentes según el puesto; orientación, observación, práctica supervisada, evaluación y educación continua. El Clearinghouse ha descrito una norma de 24 horas de capacitación para monitores; confirme requisitos actuales aplicables antes de asignar casos independientes."
+      },
+      {
+        "title": "Profesional y supervisor SAFE",
+        "body": "La capacitación inicial de dos días de Consortium for Children certifica al profesional SAFE. Un supervisor distinto, certificado en SAFE, debe supervisar el estudio. La formación de supervisores exige certificación previa. La capacitación adicional en entrevistas y actualización apoya competencia continua. No reemplaza licencias, certificación de bienestar infantil, autorización ni requisitos judiciales de Florida."
+      },
+      {
+        "title": "Funciones clínicas y de bienestar infantil",
+        "body": "El personal debe trabajar dentro de sus cualificaciones y autorización. Servicios clínicos regulados requieren licencia apropiada. Puestos del DCF o contratados pueden exigir credenciales específicas de Florida Certification Board y capacitación previa. Confirme con la agencia remitente."
+      },
+      {
+        "title": "Registros y desarrollo continuo",
+        "body": "Se recomienda documentar proveedor, tema, fecha, horas, constancias, renovaciones, verificaciones y aprobación del supervisor. Contáctenos para información de credenciales relevante. Esta página describe un marco, no afirma que todas las credenciales se posean actualmente."
+      }
+    ],
+    "notice": "Los requisitos dependen del servicio y referencia. No representa certificación por SAFE, DCF, tribunal ni SVN."
+  },
+  "Cancellation": {
+    "metaTitle": "Política de cancelación y reprogramación",
+    "metaDescription": "Avisos, retrasos, ausencias, emergencias y reembolsos de servicios familiares.",
+    "eyebrow": "Citas y tarifas",
+    "title": "Política de cancelación y reprogramación",
+    "intro": "Reservamos tiempo y personal para su familia y buscamos tratar a todos los cuidadores con justicia. Los cargos solo aplican según un acuerdo escrito informado y aceptado, sujeto a órdenes judiciales, contratos de agencias o ley vigente.",
+    "sections": [
+      {
+        "title": "Aviso previo y reprogramación",
+        "body": "Notifique al menos 24 horas antes cuando sea posible usando los datos de confirmación o llamando. Confirmaremos la solicitud y ofreceremos alternativas disponibles. No hay cargo por cancelación oportuna; lo prepagado por servicios no utilizados puede acreditarse o reembolsarse, sujeto a costos no recuperables acordados y documentados."
+      },
+      {
+        "title": "Cancelación tardía y ausencia",
+        "body": "Con menos de 24 horas de aviso puede aplicarse hasta el 50% de la tarifa reservada si se acordó por escrito. Una ausencia o cancelación después de la llegada del personal puede generar hasta la tarifa completa reservada, limitada a lo informado en el acuerdo. No se acumulan ambos cargos. El pagador responsable depende del acuerdo u orden de la corte/agencia, no de suposiciones sobre los padres."
+      },
+      {
+        "title": "Llegadas tarde",
+        "body": "Llame pronto si se retrasa. Podemos acortar la sesión para conservar la siguiente cita o reprogramar si no puede realizarse con seguridad. Un retraso de 15 minutos o más puede considerarse ausencia cuando no sea razonable continuar. No se impone penalización adicional por minuto."
+      },
+      {
+        "title": "Enfermedades, emergencias y problemas técnicos",
+        "body": "Revisamos individualmente enfermedad infantil, emergencias, clima severo, transporte y problemas reales de conexión. Avise cuando sea seguro. Podemos eximir o reducir cargos, acreditar o reprogramar. No asista si pone en riesgo la salud o seguridad."
+      },
+      {
+        "title": "Si cancelamos o interrumpimos",
+        "body": "Podemos suspender, reprogramar o terminar servicios que no puedan realizarse de modo seguro o legal. Si cancelamos por causas no atribuibles al participante, ofreceremos reprogramar o reembolsar el importe prepagado no utilizado a elección del pagador. Revisaremos y documentaremos de manera objetiva las interrupciones y cargos, comunicando a destinatarios autorizados cuando corresponda."
+      },
+      {
+        "title": "Retiro de estudio, reembolsos y consultas",
+        "body": "Antes de comenzar un estudio formal deben acordarse tarifas y etapas por escrito. Si se retira o interrumpe, contabilizaremos trabajo realizado y costos externos informados y documentados y devolveremos lo no devengado. Ningún cargo debe depender del resultado de aprobación. Solicite explicación detallada, reembolso o excepción razonable; revisaremos sin tomar partido."
+      }
+    ],
+    "notice": "Prevalecen órdenes judiciales, instrucciones del DCF/agencia, ley aplicable y acuerdo firmado. Reservar no permite alterar órdenes judiciales."
   }
 }

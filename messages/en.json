@@ -82,6 +82,11 @@
         "slug": "court-documentation",
         "name": "Court & DCF Documentation",
         "summary": "Clear, objective visit notes and reports prepared for family court, DCF case managers, and attorneys on every scheduled visit."
+      },
+      {
+        "slug": "safe-home-study",
+        "name": "S.A.F.E. Home Study Inquiries",
+        "summary": "Learn about Structured Analysis Family Evaluation and request a referral review in Jacksonville. Formal studies are subject to verified qualifications, authorization and referral requirements."
       }
     ]
   },
@@ -103,7 +108,7 @@
       },
       {
         "question": "How do I get started with a referral or custody order?",
-        "answer": "Reach out through our contact information with your court order, DCF referral, or private request, and we'll walk you through intake, scheduling, and documentation requirements."
+        "answer": "Contact us with a general description of your court order, DCF referral or private request. Our team will confirm the intake process and approved secure document delivery method. Do not send sensitive records by ordinary email."
       },
       {
         "question": "What if a family can't afford the full cost of visitation services?",
@@ -354,13 +359,244 @@
     "heroLabel": "Booking & Payment",
     "heroTitle": "Book an appointment or make a payment",
     "heroBody": "Scheduling and payments are handled separately below — you don't need to pay in order to book an appointment.",
-    "bookingTitle": "Book an Appointment",
-    "bookingBody": "Choose an available time directly on our calendar. Appointments are confirmed automatically, so there's no need to wait for a callback.",
-    "bookingButton": "Book an Appointment",
+    "bookingTitle": "Book a Virtual Intake",
+    "bookingBody": "Choose a 30-minute Google Meet appointment using our calendar. Meeting details are provided after booking. This is an initial intake appointment, not confirmation of services or case acceptance.",
+    "bookingButton": "Book a Virtual Intake",
     "bookingNotConfiguredMessage": "Online booking isn't set up yet. Please call or email us to schedule an appointment.",
     "paymentTitle": "Make a Payment",
-    "paymentBody": "Pay for services securely online. This is separate from booking — you can schedule your appointment first and pay whenever is convenient.",
+    "paymentBody": "Make a payment under your agreed service and fee terms. Scheduling is separate from payment; do not pay for a formal home study until authorization and fees are confirmed.",
     "paymentButton": "Make a Payment",
     "paymentNotConfiguredMessage": "Online payment isn't set up yet. Please call or email us for payment options."
+  },
+  "ResourceLabels": {
+    "startIntake": "Start intake",
+    "bookVirtual": "Book a virtual intake",
+    "callTeam": "Call our team",
+    "contactTeam": "Contact our team",
+    "officialResources": "Official and professional resources",
+    "nextSteps": "Helpful information",
+    "HomeStudy": "S.A.F.E. home study",
+    "Intake": "Intake & documents",
+    "ExpandedFaq": "FAQ",
+    "StaffTraining": "Staff training",
+    "Cancellation": "Cancellation policy",
+    "booking": "Booking & payment",
+    "contactSafety": "Contact us with general questions only. Do not send case records or sensitive information by ordinary email."
+  },
+  "HomeStudy": {
+    "metaTitle": "S.A.F.E. Home Study Inquiries | Jacksonville, Duval County",
+    "metaDescription": "Learn about Structured Analysis Family Evaluation, foster and adoption home study requirements, and referral intake in Jacksonville, Florida.",
+    "eyebrow": "Home study inquiries · Jacksonville, Florida",
+    "title": "S.A.F.E. home study services",
+    "intro": "Structured Analysis Family Evaluation (SAFE) is a standardized approach to understanding a prospective caregiver’s strengths, needs and readiness to provide a safe, stable home. Start with an inquiry so we can understand your referral and determine the appropriate next steps.",
+    "availability": "Home study inquiries only until the required practitioner and separate supervisor certifications, Florida professional or agency authorization, and acceptance by your referring agency or court are confirmed. We do not promise or accept payment for a formal SAFE study before those conditions are met.",
+    "sections": [
+      {
+        "title": "Who may need a home study?",
+        "body": "A home study may be requested for foster care, adoption, kinship care or guardianship. The requesting agency or court determines which assessment is appropriate. A SAFE study is not a custody evaluation, placement guarantee or replacement for the Florida Unified Home Study where that is required."
+      },
+      {
+        "title": "What the evaluation considers",
+        "body": "The study is individualized and child-centered. Requirements vary by case and may include:",
+        "items": [
+          "Interviews about family history, parenting approach, relationships and support networks.",
+          "Home environment and safety; sleeping arrangements; household members and caregiving plans.",
+          "Financial stability, references, medical information and required background or child-abuse registry checks.",
+          "Consideration of strengths, support needs and relevant risks; a written assessment for the authorized recipient."
+        ]
+      },
+      {
+        "title": "How to begin in Duval County",
+        "body": "Contact us with the type of study and referral source, without sending private records. We will clarify the requesting authority, eligibility, scope, estimated cost and documentation before any formal engagement.",
+        "items": [
+          "For foster care or dependency-related referrals in Duval and Nassau, consult the assigned case manager or Family Support Services of North Florida, the local community-based care lead agency.",
+          "For private adoption, Florida Statutes § 63.092 specifies who may perform preliminary adoption home studies. A SAFE certificate alone is not Florida authorization.",
+          "Some relative, stepparent or adult adoptions may not require a preliminary study unless the court orders one. Ask your adoption attorney or agency."
+        ]
+      },
+      {
+        "title": "Interviews, home assessment and report",
+        "body": "A virtual intake can help establish the referral and paperwork. Required in-person interviews, home visits, background screening and agency review must still be completed as applicable. No home study report or approval is guaranteed by booking an intake."
+      },
+      {
+        "title": "Timeframe, fees and confidentiality",
+        "body": "Timelines depend on the study type, referral requirements, completion of documents, screenings and scheduling. For applicable preliminary adoption studies under § 63.092, a favorable study is valid for one year; a study concerning an identified child in DCF custody has a statutory 30-day completion rule from initiation. We will provide a written scope and fee estimate before service. Information is shared only as authorized or required by law."
+      }
+    ],
+    "notice": "General educational information; not legal advice, a determination of eligibility, or confirmation of DCF or court approval."
+  },
+  "Intake": {
+    "metaTitle": "Family Intake, Documents & Virtual Appointments | Jacksonville",
+    "metaDescription": "Start family services intake, prepare referral documents and book a private Google Meet intake appointment in Jacksonville and Duval County.",
+    "eyebrow": "New client intake",
+    "title": "Start your family services intake",
+    "intro": "Whether you have a family court order, a DCF referral, a private agreement or a home study inquiry, we can help you identify the next step. Begin with a private conversation before sharing documents.",
+    "sections": [
+      {
+        "title": "1. Request your secure document instructions",
+        "body": "Call or send a general inquiry. Our team will tell you which documents are required and how to provide them through an approved, case-specific secure channel. Do not attach court orders, medical records, children’s information, ID numbers or financial records to regular email. There is no public upload form on this website."
+      },
+      {
+        "title": "2. Prepare your intake documents",
+        "body": "Keep the following ready; only provide items requested for your service and legally authorized for release:",
+        "items": [
+          "Current court order, parenting plan or DCF/agency referral, including any relevant restrictions.",
+          "Your contact information, safe contact method, scheduling availability and authorized case contact.",
+          "For visitation or exchange: relevant safety instructions, authorized participants and any required consent or service agreement.",
+          "For home study inquiries: requested study type, referring agency, household information and any agency-provided checklist. ID, references, screening consents, medical or financial records may be requested later."
+        ]
+      },
+      {
+        "title": "3. Book a virtual intake meeting",
+        "body": "Choose a 30-minute appointment using our existing Google Calendar booking page. Google Meet information is included after a booking is made. Use a private location and device, and share your safe contact method. Each caregiver may be scheduled separately when appropriate; do not invite other parties or record the meeting without authorization."
+      },
+      {
+        "title": "4. Confirm next steps",
+        "body": "Staff will review scope, safety requirements, court or agency instructions, documents, fees and availability before accepting services. A calendar booking confirms the appointment, not acceptance of your case, a visit schedule, home study approval or a placement.",
+        "items": [
+          "If you cannot safely use video, call us to discuss alternative arrangements.",
+          "Review the cancellation policy and any written service agreement before your appointment."
+        ]
+      }
+    ],
+    "notice": "For immediate danger call 911. For suspected child abuse, abandonment or neglect in Florida, contact the Florida Abuse Hotline at 1-800-962-2873. This website is not an emergency service."
+  },
+  "ExpandedFaq": {
+    "metaTitle": "Family Services FAQ | Jacksonville & Duval County",
+    "metaDescription": "Answers about supervised visitation, monitored child exchange, SAFE home studies, DCF referrals, virtual intake, fees and safety in Northeast Florida.",
+    "eyebrow": "Frequently asked questions",
+    "title": "Answers for families and referring professionals",
+    "intro": "Find practical guidance for court-ordered supervised visitation, monitored exchanges and home study inquiries in Jacksonville and Northeast Florida.",
+    "sections": [],
+    "items": [
+      {
+        "question": "Do both parents attend one intake meeting?",
+        "answer": "When appropriate, we arrange separate intake conversations to protect neutrality and safety. Our team follows the referral, court order and any protective restrictions."
+      },
+      {
+        "question": "Can I schedule a virtual intake?",
+        "answer": "Yes. Our existing calendar offers 30-minute Google Meet appointments. Access details are provided after booking. A virtual intake is not a supervised virtual visit or a substitute for required in-person home assessments."
+      },
+      {
+        "question": "How do I provide my documents?",
+        "answer": "Contact us for case-specific secure delivery instructions. Please do not send sensitive records through ordinary email or any public form. Authorized staff will confirm what is needed."
+      },
+      {
+        "question": "What should I bring to supervised visitation?",
+        "answer": "Bring only the items approved under the service agreement and court or agency instructions. Staff can explain arrival arrangements, approved visitors, food, gifts and other visit rules at intake."
+      },
+      {
+        "question": "Can I change a court-ordered visit?",
+        "answer": "Contact staff promptly. We cannot alter court orders, protective conditions or DCF requirements. Changes must follow any required authorization."
+      },
+      {
+        "question": "What happens if someone is late or cancels?",
+        "answer": "Notify our team as early as possible, preferably at least 24 hours before the appointment. Fees and rescheduling depend on the disclosed written agreement, notice, reason, and any court or agency requirements. See the cancellation policy."
+      },
+      {
+        "question": "Who receives visit notes or home study reports?",
+        "answer": "Records are handled within the applicable agreement and legal requirements. Authorized agencies, courts or other approved recipients may receive relevant documentation. Confidentiality is subject to court orders, reporting duties and law."
+      },
+      {
+        "question": "What if a visit becomes unsafe?",
+        "answer": "Safety comes first. Staff may pause, end or decline services where safety, the child’s wellbeing or court requirements cannot be maintained, and may be required to notify appropriate authorities."
+      },
+      {
+        "question": "What does S.A.F.E. stand for?",
+        "answer": "Structured Analysis Family Evaluation is Consortium for Children’s home study methodology. It evaluates caregiver readiness and support needs. It is distinct from a Florida-mandated assessment unless the requesting authority accepts it."
+      },
+      {
+        "question": "Can I get a SAFE home study in Jacksonville?",
+        "answer": "You can request an inquiry. Before accepting a formal study, the certified practitioner, separate certified supervisor, Florida authority and referring entity’s requirements must be verified. No certification or acceptance is guaranteed."
+      },
+      {
+        "question": "How long does a home study take?",
+        "answer": "Timing varies with the study type, required interviews and home assessment, documents, screenings and review. Ask your referring agency and provider for the applicable timeline. A qualifying favorable preliminary adoption home study under Florida § 63.092 is valid for one year."
+      },
+      {
+        "question": "Is a favorable home study the same as being approved for placement?",
+        "answer": "No. It is one part of the process. Licensing, agency or court decisions, and any placement or adoption steps are determined by the responsible authority."
+      },
+      {
+        "question": "What will services cost?",
+        "answer": "Ask for a written quote based on the service type, duration, travel, documentation and case requirements. Do not pay for a formal home study before the provider confirms its authorization and the terms."
+      },
+      {
+        "question": "Can you help with language access or disability accommodations?",
+        "answer": "Tell us your preferred language, safe communication method and accommodation needs. We will discuss available arrangements and applicable requirements before scheduling."
+      }
+    ],
+    "notice": "This FAQ is general information. A court order, DCF instructions and applicable law take priority over general website guidance. We do not provide legal advice."
+  },
+  "StaffTraining": {
+    "metaTitle": "Staff Training & Professional Standards | Jacksonville",
+    "metaDescription": "Learn about staff training priorities for supervised visitation, child exchange and SAFE home study practice in Jacksonville and Duval County.",
+    "eyebrow": "Safety and professional development",
+    "title": "Staff training and professional standards",
+    "intro": "Families deserve staff prepared to maintain child safety, neutrality and professional boundaries. These are the training and competency areas that guide our staffing and service-readiness process.",
+    "sections": [
+      {
+        "title": "Supervised visitation and monitored exchange",
+        "body": "Our training framework is informed by Florida’s Clearinghouse on Supervised Visitation and professional practice standards. Confirm the specific requirements of the court, contract, insurer and referring agency before assigning staff.",
+        "items": [
+          "Child development, trauma-informed care, family dynamics, cultural responsiveness and disability accommodations.",
+          "Domestic violence and coercive control awareness, child abuse and neglect, risk screening, conflict de-escalation and emergency procedures.",
+          "Neutrality, boundaries, objective observation and factual documentation, confidentiality and secure record handling.",
+          "Separate parent orientations, arrival and departure safety, visit interruption and incident response.",
+          "Florida mandatory reporting duties under § 39.201; report suspected abuse as required by law."
+        ]
+      },
+      {
+        "title": "Staff screening and readiness",
+        "body": "Recommended onboarding includes identity and qualification verification, role-appropriate background screening, documented orientation, shadowing, supervised practice, competency review, and continuing education. Florida’s Clearinghouse has described a 24-hour training standard for staff who monitor parent-child contact; verify applicable current standards and contractual requirements before assigning cases independently."
+      },
+      {
+        "title": "S.A.F.E. home study practitioner and supervisor",
+        "body": "Consortium for Children’s initial two-day SAFE training certifies practitioners in the methodology. A separate SAFE-certified supervisor must supervise the study; practitioners cannot supervise their own studies. Supervisor training requires prior practitioner certification. Interview and refresher training support continuing competence. These credentials do not replace applicable Florida licensing, child welfare certification, agency authorization or court requirements."
+      },
+      {
+        "title": "Clinical and child welfare roles",
+        "body": "Staff must only perform duties within their verified qualifications and authorized scope. Regulated clinical services require appropriate licensure. Florida DCF and contracted child welfare roles may require role-specific Florida Certification Board credentials and pre-service training. Confirm the exact requirements with the referring agency."
+      },
+      {
+        "title": "Training records and continuing development",
+        "body": "Recommended records include training provider, title, date, hours, completion evidence, renewals, screening status and supervisor sign-off. Contact the team to discuss qualification information relevant to a referral or employment inquiry. This page describes the training framework, not a claim that every credential listed is currently held."
+      }
+    ],
+    "notice": "Training requirements depend on service scope and referral. This page does not represent certification of our organization by SAFE, DCF, the court or SVN."
+  },
+  "Cancellation": {
+    "metaTitle": "Cancellation & Rescheduling Policy | A New Day Family Services",
+    "metaDescription": "Review notice, late arrivals, missed appointments, emergencies, safety-related cancellations and refunds for family services in Northeast Florida.",
+    "eyebrow": "Appointments and fees",
+    "title": "Cancellation and rescheduling policy",
+    "intro": "We value your time and reserve staff and appointment time for your family. Our goal is to keep services reliable while treating each caregiver fairly. Fees apply only as disclosed and accepted in your written service agreement, subject to any controlling court order, agency contract or law.",
+    "sections": [
+      {
+        "title": "Advance notice and rescheduling",
+        "body": "Please notify our team at least 24 hours before your scheduled appointment when possible. Use the contact information provided in your confirmation, or call the office. We will acknowledge the request and offer available alternatives as appropriate. Timely cancellation has no cancellation charge; any prepaid amount for unused services can be credited or refunded, subject to agreed, documented nonrecoverable costs."
+      },
+      {
+        "title": "Late cancellation and missed appointments",
+        "body": "A cancellation with less than 24 hours’ notice may result in a fee of up to 50% of the reserved session fee where agreed in writing. A no-show or cancellation after staff have arrived may result in up to the full reserved session fee, limited to amounts disclosed in the service agreement. We will not apply both fees to the same session. The responsible payer is determined by the applicable written agreement or court/agency direction, not assumptions about either parent."
+      },
+      {
+        "title": "Late arrivals",
+        "body": "Call promptly if delayed. Staff may shorten a session to preserve the next appointment, or reschedule if safe service cannot be maintained. A delay of 15 minutes or more may be treated as a missed appointment when the service cannot reasonably proceed. No additional per-minute penalty is imposed under this policy."
+      },
+      {
+        "title": "Illness, emergencies and technology problems",
+        "body": "Child illness, family emergencies, severe weather, transportation disruptions and genuine connectivity problems are reviewed individually. Notify staff as soon as it is safe to do so. We may waive or reduce fees, offer a credit or arrange a new time when appropriate. Please do not attend if doing so would jeopardize health or safety."
+      },
+      {
+        "title": "When we cancel or stop a service",
+        "body": "We may pause, reschedule or terminate a service where it cannot be conducted safely or lawfully. If our team cancels for reasons not caused by a participant, we will offer rescheduling or refund the unused prepaid service amount, at the payer’s choice. Safety-related interruptions and fees will be reviewed under the service agreement, documented objectively and communicated to authorized recipients when required."
+      },
+      {
+        "title": "Home study withdrawal, refunds and questions",
+        "body": "Before a formal home study begins, fees and milestones must be agreed in writing. If work is withdrawn or discontinued, we will account for completed work and disclosed, documented third-party costs and return the unearned balance. No fee should depend on an approval outcome. Contact us for an itemized explanation, a refund request or a reasonable exception; we will review concerns without taking sides."
+      }
+    ],
+    "notice": "Court orders, DCF or other agency instructions, applicable law and the signed service agreement take priority. A booking is not permission to change any court-ordered arrangement."
   }
 }

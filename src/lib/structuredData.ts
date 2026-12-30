@@ -23,11 +23,11 @@ export function organizationJsonLd() {
   };
 }
 
-export function faqJsonLd() {
+export function faqJsonLd(items: readonly { question: string; answer: string }[] = faqs) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
+    mainEntity: items.map((f) => ({
       "@type": "Question",
       name: f.question,
       acceptedAnswer: {

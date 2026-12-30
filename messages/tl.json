@@ -82,6 +82,11 @@
         "slug": "court-documentation",
         "name": "Dokumentasyon para sa Korte at DCF",
         "summary": "Malinaw at obhetibong mga tala ng pagbisita at ulat na inihahanda para sa family court, mga case manager ng DCF, at abogado sa bawat naka-iskedyul na pagbisita."
+      },
+      {
+        "slug": "safe-home-study",
+        "name": "S.A.F.E. Home Study Inquiry",
+        "summary": "Alamin ang Structured Analysis Family Evaluation at humiling ng referral review sa Jacksonville. Ang pormal na study ay kailangan ng verified qualifications, authorization at referral requirements."
       }
     ]
   },
@@ -103,7 +108,7 @@
       },
       {
         "question": "Paano ako magsisimula gamit ang referral o custody order?",
-        "answer": "Makipag-ugnayan sa amin gamit ang aming impormasyon sa pakikipag-ugnayan kasama ang inyong court order, DCF referral, o pribadong kahilingan, at gagabayan namin kayo sa proseso ng intake, pag-iskedyul, at mga kinakailangang dokumentasyon."
+        "answer": "Makipag-ugnayan sa amin tungkol sa court order, DCF referral o pribadong kahilingan. Kukumpirmahin namin ang intake at aprubadong ligtas na paraan ng pagpapadala ng dokumento. Huwag magpadala ng sensitibong rekord sa ordinaryong email."
       },
       {
         "question": "Paano kung hindi kaya ng isang pamilya ang buong halaga ng serbisyo ng visitation?",
@@ -354,13 +359,244 @@
     "heroLabel": "Pag-book at Pagbabayad",
     "heroTitle": "Mag-book ng appointment o magbayad",
     "heroBody": "Hiwalay na pinangangasiwaan ang pag-book at pagbabayad sa ibaba — hindi kailangang magbayad muna para makapag-book ng appointment.",
-    "bookingTitle": "Mag-book ng Appointment",
-    "bookingBody": "Pumili ng available na oras direkta sa aming kalendaryo. Awtomatikong nakukumpirma ang mga appointment, kaya hindi na kailangang maghintay ng tawag pabalik.",
-    "bookingButton": "Mag-book ng Appointment",
+    "bookingTitle": "Mag-book ng Virtual Intake",
+    "bookingBody": "Pumili ng 30-minutong Google Meet appointment sa aming calendar. Ibibigay ang detalye matapos mag-book. Initial intake ito, hindi kumpirmasyon ng serbisyo o pagtanggap ng kaso.",
+    "bookingButton": "Mag-book ng Virtual Intake",
     "bookingNotConfiguredMessage": "Hindi pa available ang online booking. Mangyaring tumawag o mag-email sa amin para mag-iskedyul ng appointment.",
     "paymentTitle": "Magbayad",
-    "paymentBody": "Ligtas na magbayad para sa mga serbisyo online. Hiwalay ito sa pag-book — maaari mo munang i-iskedyul ang iyong appointment at magbayad kung kailan mo gusto.",
+    "paymentBody": "Magbayad ayon sa napagkasunduang serbisyo at fee terms. Hiwalay ang booking at pagbabayad; huwag magbayad ng pormal na study bago makumpirma ang authorization at fees.",
     "paymentButton": "Magbayad",
     "paymentNotConfiguredMessage": "Hindi pa available ang online na pagbabayad. Mangyaring tumawag o mag-email sa amin para sa mga opsyon sa pagbabayad."
+  },
+  "ResourceLabels": {
+    "startIntake": "Simulan ang intake",
+    "bookVirtual": "Mag-book ng virtual intake",
+    "callTeam": "Tumawag sa amin",
+    "contactTeam": "Makipag-ugnayan sa amin",
+    "officialResources": "Opisyal at propesyonal na mapagkukunan",
+    "nextSteps": "Kapaki-pakinabang na impormasyon",
+    "HomeStudy": "S.A.F.E. home study",
+    "Intake": "Intake at mga dokumento",
+    "ExpandedFaq": "Mga tanong",
+    "StaffTraining": "Pagsasanay ng tauhan",
+    "Cancellation": "Patakaran sa pagkansela",
+    "booking": "Booking at pagbabayad",
+    "contactSafety": "Makipag-ugnayan para sa pangkalahatang tanong. Huwag magpadala ng sensitibong impormasyon o rekord sa ordinaryong email."
+  },
+  "HomeStudy": {
+    "metaTitle": "S.A.F.E. Home Study Inquiry | Jacksonville, Duval County",
+    "metaDescription": "Alamin ang SAFE, mga kinakailangan para sa home study at intake sa Jacksonville, Florida.",
+    "eyebrow": "Mga home study inquiry · Jacksonville",
+    "title": "Mga serbisyo ng S.A.F.E. home study",
+    "intro": "Ang Structured Analysis Family Evaluation (SAFE) ay nakaayos na paraan upang maunawaan ang lakas, pangangailangan at kahandaan ng isang magiging tagapag-alaga na magbigay ng ligtas at matatag na tahanan. Magsimula sa pagtatanong tungkol sa referral at susunod na hakbang.",
+    "availability": "Pagtatanong lamang hanggang makumpirma ang sertipikasyon ng practitioner at hiwalay na supervisor, pahintulot ng Florida para sa propesyonal o ahensya, at pagtanggap ng nag-refer na ahensya o korte. Hindi kami nangangako o tumatanggap ng bayad para sa pormal na SAFE study bago makumpirma ang mga ito.",
+    "sections": [
+      {
+        "title": "Sino ang maaaring mangailangan ng home study?",
+        "body": "Maaaring hilingin ito para sa foster care, adoption, kinship care o guardianship. Ang ahensya o korte ang nagpapasya kung anong pagsusuri ang kailangan. Hindi ito custody evaluation, garantiya ng placement, o kapalit ng Florida Unified Home Study kung kinakailangan iyon."
+      },
+      {
+        "title": "Saklaw ng pagsusuri",
+        "body": "Ang pagsusuri ay nakatuon sa bata at sa bawat pamilya. Depende sa kaso, maaaring kasama ang:",
+        "items": [
+          "Mga panayam tungkol sa kasaysayan ng pamilya, pagpapalaki ng anak, relasyon at suporta.",
+          "Kaligtasan ng tahanan, tulugan, kasambahay at plano sa pangangalaga.",
+          "Katatagan sa pananalapi, references, medikal na impormasyon at kinakailangang pagsusuri ng background at child-abuse records.",
+          "Mga kalakasan, pangangailangan, panganib at ulat para sa awtorisadong tatanggap."
+        ]
+      },
+      {
+        "title": "Paano magsisimula sa Duval County",
+        "body": "Sabihin ang uri ng study at referral source nang hindi nagpapadala ng pribadong rekord. Lilinawin namin ang awtoridad, eligibility, saklaw, tinatayang gastos at dokumentasyon bago ang pormal na serbisyo.",
+        "items": [
+          "Para sa foster care o dependency sa Duval at Nassau, kumonsulta sa case manager o Family Support Services of North Florida, ang lokal na lead agency.",
+          "Para sa pribadong adoption, tinutukoy ng Florida Statutes § 63.092 kung sino ang maaaring magsagawa ng preliminary home study. Hindi sapat ang SAFE certificate lamang bilang pahintulot ng Florida.",
+          "Sa ilang adoption ng kamag-anak, stepparent o adult, maaaring hindi kailangan ang preliminary study maliban kung iniutos ng korte. Magtanong sa abogado o ahensya."
+        ]
+      },
+      {
+        "title": "Panayam, pagsusuri sa tahanan at ulat",
+        "body": "Makakatulong ang virtual intake sa referral at papeles. Dapat pa ring gawin ang kinakailangang personal na panayam, home visit, screening at pagsusuri ng ahensya. Hindi garantiya ang intake ng home study report o approval."
+      },
+      {
+        "title": "Tagal, bayad at pagiging kompidensyal",
+        "body": "Depende ang tagal sa uri, requirements, dokumento, screening at iskedyul. Sa mga naaangkop na preliminary adoption study sa § 63.092, may bisa ang favorable study nang isang taon; para sa natukoy na batang nasa custody ng DCF, may 30-araw na tuntunin mula sa pagsisimula. Ibibigay ang saklaw at tantiya nang nakasulat bago ang serbisyo. Ibinabahagi lamang ang impormasyon kung pinahihintulutan o hinihingi ng batas."
+      }
+    ],
+    "notice": "Pangkalahatang impormasyong pang-edukasyon; hindi legal na payo, desisyon sa eligibility o kumpirmasyon ng approval ng DCF o korte."
+  },
+  "Intake": {
+    "metaTitle": "Intake, Dokumento at Virtual Appointments | Jacksonville",
+    "metaDescription": "Simulan ang intake, ihanda ang referral documents at mag-book ng Google Meet intake sa Jacksonville at Duval.",
+    "eyebrow": "Intake ng bagong client",
+    "title": "Simulan ang intake para sa serbisyong pampamilya",
+    "intro": "May court order, DCF referral, pribadong kasunduan o home study inquiry man, magsimula sa pribadong pag-uusap bago magbahagi ng mga dokumento.",
+    "sections": [
+      {
+        "title": "1. Humingi ng ligtas na paraan ng pagpapadala ng dokumento",
+        "body": "Tumawag o magpadala ng pangkalahatang inquiry. Sasabihin ng team kung aling dokumento ang kailangan at ang aprubadong ligtas na channel para sa iyong kaso. Huwag mag-attach ng court order, medikal na rekord, impormasyon ng bata, ID number o rekord sa pananalapi sa ordinaryong email. Walang pampublikong upload form dito."
+      },
+      {
+        "title": "2. Ihanda ang mga dokumento",
+        "body": "Ihanda ang sumusunod; ibigay lamang ang hiniling at legal na pinahihintulutang ibahagi:",
+        "items": [
+          "Kasalukuyang court order, parenting plan o DCF/agency referral at mga kaugnay na paghihigpit.",
+          "Contact details, ligtas na paraan ng komunikasyon, availability at awtorisadong case contact.",
+          "Para sa visitation/exchange: tagubilin sa kaligtasan, mga awtorisadong kalahok at kinakailangang consent o kasunduan.",
+          "Para sa home study inquiry: uri ng study, referral agency, impormasyon ng household at checklist. Maaaring humingi kalaunan ng ID, references, consent sa screening o medikal at pinansyal na rekord."
+        ]
+      },
+      {
+        "title": "3. Mag-book ng virtual intake",
+        "body": "Pumili ng 30-minutong appointment sa aming Google Calendar booking page. Ibibigay ang Google Meet information pagkatapos mag-book. Gumamit ng pribadong lugar at device at tukuyin ang ligtas na contact method. Maaaring magkahiwalay ang intake ng bawat caregiver; huwag mag-imbita o mag-record nang walang pahintulot."
+      },
+      {
+        "title": "4. Kumpirmahin ang susunod na hakbang",
+        "body": "Susuriin ng staff ang saklaw, kaligtasan, tagubilin ng korte/ahensya, dokumento, bayad at availability bago tanggapin ang serbisyo. Ang booking ay kumpirmasyon ng appointment, hindi pagtanggap ng kaso, iskedyul ng visitation, approval ng home study o placement.",
+        "items": [
+          "Kung hindi ligtas ang video, tumawag upang talakayin ang ibang paraan.",
+          "Basahin ang patakaran sa pagkansela at nakasulat na kasunduan bago ang appointment."
+        ]
+      }
+    ],
+    "notice": "Sa agarang panganib, tumawag sa 911. Para sa pinaghihinalaang child abuse, abandonment o neglect sa Florida, tumawag sa 1-800-962-2873. Hindi emergency service ang website."
+  },
+  "ExpandedFaq": {
+    "metaTitle": "Mga Tanong sa Family Services | Jacksonville at Duval",
+    "metaDescription": "Mga sagot tungkol sa supervised visitation, exchange, SAFE, intake, bayad at kaligtasan.",
+    "eyebrow": "Mga madalas itanong",
+    "title": "Mga sagot para sa pamilya at mga nagre-refer",
+    "intro": "Praktikal na impormasyon para sa court-ordered supervised visitation, monitored exchange at home study inquiry sa Jacksonville at Northeast Florida.",
+    "sections": [],
+    "items": [
+      {
+        "question": "Magkasama ba ang magulang sa intake?",
+        "answer": "Kung naaangkop, magkahiwalay ang pag-uusap para sa kaligtasan at neutrality, alinsunod sa referral, court order at protective restrictions."
+      },
+      {
+        "question": "Maaari bang virtual ang intake?",
+        "answer": "Oo. May 30-minutong Google Meet appointments ang calendar. Ibibigay ang detalye matapos mag-book. Hindi ito virtual supervised visit o kapalit ng kinakailangang personal na home assessment."
+      },
+      {
+        "question": "Paano ibibigay ang dokumento?",
+        "answer": "Humingi ng case-specific safe delivery instructions. Huwag magpadala ng sensitibong rekord sa ordinaryong email o public form. Kukumpirmahin ng awtorisadong staff ang kailangan."
+      },
+      {
+        "question": "Ano ang dadalhin sa visitation?",
+        "answer": "Mga bagay lamang na pinapayagan ng agreement at korte o ahensya. Ipaliwanag ng staff ang arrival, bisita, pagkain, regalo at patakaran sa intake."
+      },
+      {
+        "question": "Maaari bang baguhin ang court-ordered visit?",
+        "answer": "Magbigay-alam agad. Hindi namin maaaring baguhin ang court order, protective restrictions o DCF requirements. Kailangan ang naaangkop na pahintulot."
+      },
+      {
+        "question": "Paano kung mahuli o magkansela?",
+        "answer": "Magbigay-alam agad, mas mabuti 24 oras bago ang appointment. Ang bayad at rescheduling ay depende sa nakasulat na kasunduan, abiso, dahilan at court/agency requirements. Tingnan ang cancellation policy."
+      },
+      {
+        "question": "Sino ang tatanggap ng ulat?",
+        "answer": "Ang rekord ay pinangangasiwaan ayon sa kasunduan at batas. Maaaring matanggap ng awtorisadong ahensya, korte o ibang aprubadong recipient ang kaugnay na ulat. May limitasyon ang confidentiality ayon sa batas at reporting duties."
+      },
+      {
+        "question": "Paano kung hindi ligtas ang visit?",
+        "answer": "Kaligtasan muna. Maaaring ihinto, tapusin o tanggihan ang serbisyo kung hindi mapanatili ang kaligtasan, kapakanan ng bata o court requirements, at magbigay-alam sa awtoridad kung kailangan."
+      },
+      {
+        "question": "Ano ang ibig sabihin ng S.A.F.E.?",
+        "answer": "Structured Analysis Family Evaluation ang methodology ng Consortium for Children. Sinusuri nito ang kahandaan at pangangailangan ng caregiver. Hindi ito kapalit ng Florida assessment maliban kung tinatanggap ng awtoridad."
+      },
+      {
+        "question": "Maaari ba akong humiling ng SAFE study sa Jacksonville?",
+        "answer": "Maaari kang magtanong. Bago tanggapin ang pormal na study, dapat ma-verify ang sertipikadong practitioner at hiwalay na supervisor, Florida authorization at requirements ng referring entity. Walang garantisadong certification o acceptance."
+      },
+      {
+        "question": "Gaano katagal ang home study?",
+        "answer": "Depende sa uri, panayam, pagsusuri ng tahanan, dokumento, screening at review. Magtanong tungkol sa deadline. May bisa nang isang taon ang qualifying favorable preliminary adoption home study sa Florida § 63.092."
+      },
+      {
+        "question": "Garantiya ba ng placement ang favorable study?",
+        "answer": "Hindi. Bahagi lamang ito ng proseso. Ang nararapat na awtoridad ang nagpapasya sa licensing, approval, placement o adoption."
+      },
+      {
+        "question": "Magkano ang serbisyo?",
+        "answer": "Humingi ng nakasulat na quote ayon sa uri, tagal, travel, dokumentasyon at requirements. Huwag magbayad para sa pormal na home study bago makumpirma ang authorization at mga tuntunin."
+      },
+      {
+        "question": "May tulong ba sa wika o accessibility?",
+        "answer": "Sabihin ang gustong wika, ligtas na komunikasyon at accommodation needs. Tatalakayin ang mga opsyon at requirements bago mag-iskedyul."
+      }
+    ],
+    "notice": "Pangkalahatang impormasyon lamang, hindi legal na payo. Masusunod ang court order, DCF instructions at batas."
+  },
+  "StaffTraining": {
+    "metaTitle": "Staff Training at Professional Standards | Jacksonville",
+    "metaDescription": "Mga larangan ng training para sa supervised visitation at SAFE practice sa Jacksonville at Duval.",
+    "eyebrow": "Kaligtasan at propesyonal na pag-unlad",
+    "title": "Pagsasanay ng tauhan at propesyonal na pamantayan",
+    "intro": "Karapat-dapat ang pamilya sa staff na handang panatilihin ang kaligtasan ng bata, neutrality at professional boundaries. Ito ang mga larangan ng training at competency na gumagabay sa staff at service readiness.",
+    "sections": [
+      {
+        "title": "Supervised visitation at monitored exchange",
+        "body": "Ang framework ay batay sa mga gabay ng Florida Clearinghouse on Supervised Visitation at professional standards. Kumpirmahin ang requirements ng korte, kontrata, insurer at referral agency bago mag-assign ng staff.",
+        "items": [
+          "Child development, trauma-informed care, family dynamics, cultural responsiveness at accessibility.",
+          "Domestic violence, coercive control, child abuse at neglect, risk screening, de-escalation at emergencies.",
+          "Neutrality, boundaries, objective observation, documentation, confidentiality at record security.",
+          "Hiwalay na orientation, ligtas na pagdating at pag-alis, pagputol ng visit at incident response.",
+          "Mandatory reporting sa Florida § 39.201; mag-ulat ng pinaghihinalaang abuso ayon sa batas."
+        ]
+      },
+      {
+        "title": "Screening at kahandaan",
+        "body": "Inirerekomenda ang identity at qualification verification, background screening ayon sa role, orientation, shadowing, supervised practice, competency review at continuing education. Inilarawan ng Clearinghouse ang 24-hour training standard para sa staff na nagmo-monitor ng parent-child contact; tiyakin ang kasalukuyang naaangkop na requirements bago mag-assign ng independent cases."
+      },
+      {
+        "title": "S.A.F.E. practitioner at supervisor",
+        "body": "Ang dalawang-araw na SAFE training ng Consortium for Children ay nagse-certify ng practitioner sa methodology. Kailangan ang hiwalay na SAFE-certified supervisor; hindi maaaring i-supervise ng practitioner ang sariling study. Kailangan ang practitioner certification bago ang supervisor training. Interview at refresher training ang sumusuporta sa competency. Hindi nito pinapalitan ang Florida licensing, child welfare certification, agency authorization o court requirements."
+      },
+      {
+        "title": "Clinical at child welfare roles",
+        "body": "Dapat manatili sa verified qualifications at authorized scope ang staff. Kailangan ng angkop na lisensya ang regulated clinical services. Maaaring mangailangan ng Florida Certification Board credential at pre-service training ang DCF at contracted child welfare roles. Kumpirmahin sa referral agency."
+      },
+      {
+        "title": "Training records at patuloy na pag-unlad",
+        "body": "Inirerekomendang itala ang training provider, paksa, petsa, oras, completion evidence, renewals, screening status at supervisor sign-off. Makipag-ugnayan para sa qualification information. Framework ito, hindi pag-aangkin na hawak na ang lahat ng credential."
+      }
+    ],
+    "notice": "Depende sa service at referral ang requirements. Hindi ito pahayag ng certification ng SAFE, DCF, korte o SVN."
+  },
+  "Cancellation": {
+    "metaTitle": "Patakaran sa Pagkansela at Pag-reschedule",
+    "metaDescription": "Abiso, pagkaantala, no-show, emergency at refund para sa family services.",
+    "eyebrow": "Appointments at bayad",
+    "title": "Patakaran sa pagkansela at pag-reschedule",
+    "intro": "Nagrereserba kami ng staff at oras para sa pamilya at layuning maging patas sa bawat caregiver. May bayad lamang kung nakasaad at tinanggap sa written service agreement, ayon sa court order, agency contract o batas.",
+    "sections": [
+      {
+        "title": "Maagang abiso at pag-reschedule",
+        "body": "Magbigay-alam nang hindi bababa sa 24 oras bago ang appointment kung posible, gamit ang contact details sa confirmation o tawag. Kikilalanin namin ang kahilingan at mag-aalok ng available na alternatibo. Walang cancellation fee sa napapanahong pagkansela; maaaring i-credit o i-refund ang prepaid na hindi nagamit, maliban sa napagkasunduan at dokumentadong hindi mababawi na gastos."
+      },
+      {
+        "title": "Late cancellation at no-show",
+        "body": "Kung kulang sa 24 oras ang abiso, maaaring singilin ang hanggang 50% ng reserved session fee kung napagkasunduan nang nakasulat. Ang no-show o pagkansela matapos dumating ang staff ay maaaring singilin hanggang buong reserved fee, limitado sa nakasaad sa kasunduan. Hindi parehong sisingilin ang dalawang fee. Ang payer ay ayon sa kasunduan o court/agency direction, hindi palagay tungkol sa magulang."
+      },
+      {
+        "title": "Huling pagdating",
+        "body": "Tumawag agad kung mahuhuli. Maaaring paikliin ang session para sa susunod na appointment o mag-reschedule kung hindi ligtas magpatuloy. Ang 15 minutong pagkaantala o higit pa ay maaaring ituring na no-show kung hindi makatwirang magpatuloy. Walang dagdag na per-minute penalty."
+      },
+      {
+        "title": "Sakit, emergency at problema sa teknolohiya",
+        "body": "Indibidwal na susuriin ang sakit ng bata, family emergency, matinding panahon, transportasyon at tunay na problema sa connection. Magbigay-alam kapag ligtas. Maaaring bawasan o alisin ang fee, magbigay ng credit o mag-reschedule. Huwag dumalo kung mapanganib sa kalusugan o kaligtasan."
+      },
+      {
+        "title": "Kung kami ang magkansela o huminto",
+        "body": "Maaaring ihinto, i-reschedule o tapusin ang serbisyo kung hindi ligtas o legal. Kung magkansela kami sa dahilang hindi kasalanan ng participant, mag-aalok ng reschedule o refund ng hindi nagamit na prepaid amount, ayon sa pagpili ng payer. Susuriin at idodokumento ang safety interruptions at fees ayon sa kasunduan at ipaaalam sa awtorisadong recipient kung kailangan."
+      },
+      {
+        "title": "Pag-withdraw ng home study, refund at mga tanong",
+        "body": "Bago magsimula ang pormal na study, dapat may nakasulat na kasunduan sa bayad at milestones. Kung ihinto, bibilangin ang natapos na trabaho at nakasaad, dokumentadong third-party costs at ibabalik ang unearned balance. Hindi dapat nakadepende sa approval ang fee. Humingi ng detalyadong paliwanag, refund o makatwirang exception; rerepasuhin nang walang kinikilingan."
+      }
+    ],
+    "notice": "Masusunod ang court order, DCF o agency instructions, batas at pirmadong kasunduan. Ang booking ay hindi pahintulot na baguhin ang court-ordered arrangement."
   }
 }

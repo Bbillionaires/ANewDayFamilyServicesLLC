@@ -8,7 +8,7 @@ function pathFor(locale: string, route: string) {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["", "/services", "/about", "/community-resources", "/careers", "/booking", "/donate"];
+  const routes = ["", "/services", "/about", "/community-resources", "/careers", "/booking", "/donate", "/safe-home-study", "/intake", "/faq", "/staff-training", "/cancellation-policy"];
 
   return routes.flatMap((route) =>
     routing.locales.map((locale) => ({

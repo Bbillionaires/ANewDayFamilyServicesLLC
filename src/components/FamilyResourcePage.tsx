@@ -142,7 +142,7 @@ export default async function FamilyResourcePage({ locale, resource }: { locale:
             <div className="rounded-2xl border border-harbor-100 p-6">
               <h2 className="font-display text-xl font-bold text-harbor-900">{labels("contactTeam")}</h2>
               <p className="mt-3 text-sm text-harbor-700">{labels("contactSafety")}</p>
-              <a href={phoneHref} className="mt-4 block font-semibold text-harbor-900 underline">{siteConfig.phone}</a>
+              <a href={phoneHref} className="mt-4 block text-2xl font-bold text-harbor-900 underline">{siteConfig.phone}</a>
               <a href={mailHref} className="mt-2 block break-all text-sm text-harbor-800 underline">{siteConfig.email}</a>
             </div>
           </aside>

@@ -434,7 +434,7 @@
     "sections": [
       {
         "title": "1. Solicite instrucciones seguras para documentos",
-        "body": "Llame o envíe una consulta general. El equipo le indicará los documentos requeridos y un canal seguro aprobado para su caso. No adjunte órdenes judiciales, expedientes médicos, datos de menores, números de identificación ni registros financieros a correos ordinarios. Este sitio no tiene formulario público de carga."
+        "body": "Llame o envíe una consulta general, o suba sus documentos de forma segura a continuación. No adjunte órdenes judiciales, expedientes médicos, datos de menores, números de identificación ni registros financieros a correos ordinarios — use el formulario seguro de carga en esta página, o pida instrucciones alternativas a nuestro equipo."
       },
       {
         "title": "2. Prepare los documentos",
@@ -459,7 +459,37 @@
         ]
       }
     ],
-    "notice": "En peligro inmediato, llame al 911. Para sospecha de maltrato, abandono o negligencia infantil en Florida, llame al 1-800-962-2873. Este sitio no es un servicio de emergencia."
+    "notice": "En peligro inmediato, llame al 911. Para sospecha de maltrato, abandono o negligencia infantil en Florida, llame al 1-800-962-2873. Este sitio no es un servicio de emergencia.",
+    "uploadTitle": "Suba sus documentos",
+    "uploadIntro": "¿Ya sabe qué se necesita? Adjunte sus documentos a continuación en lugar de enviarlos por correo electrónico.",
+    "nameLabel": "Nombre completo",
+    "emailLabel": "Correo electrónico",
+    "phoneLabel": "Teléfono",
+    "referralTypeLabel": "¿Para qué es esto?",
+    "referralTypePlaceholder": "Seleccione una opción",
+    "referralTypeOptions": [
+      "Visitación ordenada por el tribunal",
+      "Referencia de DCF",
+      "Acuerdo privado o de custodia",
+      "Consulta de estudio de hogar S.A.F.E.",
+      "Otro"
+    ],
+    "notesLabel": "Notas (solo información general — no incluya datos sensibles aquí; adjúntelos como documentos)",
+    "documentsLabel": "Documentos (PDF, Word o imagen — hasta 5 archivos, 8MB cada uno)",
+    "uploadSubmit": "Subir Documentos",
+    "uploadSubmitting": "Subiendo…",
+    "requiredNote": "Los campos marcados con * son obligatorios.",
+    "uploadConsentNote": "Al enviar, usted consiente que A New Day Family Services LLC use esta información y estos documentos para procesar su admisión. Adjunte solo lo que se le haya solicitado.",
+    "uploadSuccessMessage": "Gracias — sus documentos fueron recibidos y enviados de forma segura a nuestro equipo. Nos pondremos en contacto con los próximos pasos.",
+    "uploadErrorMessage": "Hubo un problema al enviar sus documentos. Intente nuevamente o llame a nuestro equipo.",
+    "uploadNotConfiguredMessage": "La carga de documentos en línea aún no está completamente configurada en este sitio. Llame a nuestro equipo para instrucciones de entrega segura.",
+    "uploadInvalidEmailMessage": "Ingrese una dirección de correo electrónico válida.",
+    "uploadMissingFieldsMessage": "Complete su nombre y correo electrónico antes de enviar.",
+    "uploadNoFilesMessage": "Adjunte al menos un documento.",
+    "uploadTooManyFilesMessage": "Adjunte no más de 5 documentos.",
+    "uploadFileTooLargeMessage": "Cada documento debe pesar menos de 8MB.",
+    "uploadTotalTooLargeMessage": "El tamaño total de todos los documentos debe ser menor a 20MB.",
+    "uploadFileInvalidTypeMessage": "Suba solo archivos PDF, Word o imagen (JPG/PNG)."
   },
   "ExpandedFaq": {
     "metaTitle": "Preguntas frecuentes de servicios familiares | Jacksonville y Duval",

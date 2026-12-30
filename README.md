@@ -116,4 +116,18 @@ Open `http://localhost:3000`.
 
 ## Family intake resource expansion
 
-New pages: `/safe-home-study`, `/intake`, `/faq`, `/staff-training`, and `/cancellation-policy`. Home study is inquiries only pending verification of the required SAFE credentials and Florida/referral authorization. The existing Google Meet schedule is used for virtual intake; there is no new video API. The public intake page explains how to contact the team for case-specific secure delivery, and intentionally does not accept uploads until a vetted portal is configured. See [intake launch plan](docs/intake-launch-plan.md) before enabling uploads, adopting the cancellation policy, or advertising formal SAFE home studies.
+New pages: `/safe-home-study`, `/intake`, `/faq`, `/staff-training`, and `/cancellation-policy`. Home study is inquiries only pending verification of the required SAFE credentials and Florida/referral authorization. The existing Google Meet schedule is used for virtual intake; there is no new video API. See [intake launch plan](docs/intake-launch-plan.md) before adopting the cancellation policy or advertising formal SAFE home studies.
+
+## Intake document upload
+
+`/intake` also embeds `src/components/IntakeDocumentUploadForm.tsx`, which posts to
+`/api/intake-documents` (`src/app/api/intake-documents/route.ts`). A visitor can attach up to
+5 files (PDF/Word/JPG/PNG, 8MB each, 20MB total) alongside their name/email/phone/referral
+type; the server validates type/size and each file's magic-byte signature, then emails the
+attachments via the same [Resend](https://resend.com) account as the Careers form to
+`INTAKE_NOTIFICATION_EMAIL`, with the submitter's address as `replyTo`. **Without
+`RESEND_API_KEY` set, it tells visitors to call instead of erroring.** This is a lightweight
+upload-to-email relay, not a secure case-management portal — nothing is stored beyond the
+notification email itself (no database, no access control, no audit log, no malware scanning
+beyond type validation). See [intake launch plan](docs/intake-launch-plan.md) for exactly what
+this does and does not cover, and when to move to the recommended Supabase-based portal instead.

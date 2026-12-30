@@ -434,7 +434,7 @@
     "sections": [
       {
         "title": "1. Humingi ng ligtas na paraan ng pagpapadala ng dokumento",
-        "body": "Tumawag o magpadala ng pangkalahatang inquiry. Sasabihin ng team kung aling dokumento ang kailangan at ang aprubadong ligtas na channel para sa iyong kaso. Huwag mag-attach ng court order, medikal na rekord, impormasyon ng bata, ID number o rekord sa pananalapi sa ordinaryong email. Walang pampublikong upload form dito."
+        "body": "Tumawag o magpadala ng pangkalahatang inquiry, o i-upload ang iyong mga dokumento nang ligtas sa ibaba. Huwag mag-attach ng court order, medikal na rekord, impormasyon ng bata, ID number o rekord sa pananalapi sa ordinaryong email — gamitin ang ligtas na upload form sa pahinang ito, o magtanong sa aming team para sa ibang paraan ng pagpapadala."
       },
       {
         "title": "2. Ihanda ang mga dokumento",
@@ -459,7 +459,37 @@
         ]
       }
     ],
-    "notice": "Sa agarang panganib, tumawag sa 911. Para sa pinaghihinalaang child abuse, abandonment o neglect sa Florida, tumawag sa 1-800-962-2873. Hindi emergency service ang website."
+    "notice": "Sa agarang panganib, tumawag sa 911. Para sa pinaghihinalaang child abuse, abandonment o neglect sa Florida, tumawag sa 1-800-962-2873. Hindi emergency service ang website.",
+    "uploadTitle": "I-upload ang iyong mga dokumento",
+    "uploadIntro": "Alam mo na ba kung ano ang kailangan? I-attach ang iyong mga dokumento sa ibaba sa halip na ipadala sa email.",
+    "nameLabel": "Buong pangalan",
+    "emailLabel": "Email",
+    "phoneLabel": "Telepono",
+    "referralTypeLabel": "Para saan ito?",
+    "referralTypePlaceholder": "Pumili ng isa",
+    "referralTypeOptions": [
+      "Court-ordered na visitation",
+      "DCF referral",
+      "Pribado o custody agreement",
+      "S.A.F.E. home study inquiry",
+      "Iba pa"
+    ],
+    "notesLabel": "Mga tala (pangkalahatang impormasyon lamang — huwag ilagay dito ang sensitibong detalye; i-attach na lang bilang dokumento)",
+    "documentsLabel": "Mga dokumento (PDF, Word, o imahe — hanggang 5 files, 8MB bawat isa)",
+    "uploadSubmit": "I-upload ang mga Dokumento",
+    "uploadSubmitting": "Ina-upload…",
+    "requiredNote": "Ang mga field na may marka na * ay kinakailangan.",
+    "uploadConsentNote": "Sa pagsumite, pumapayag kang gamitin ng A New Day Family Services LLC ang impormasyong ito at ang mga dokumentong ito para iproseso ang iyong intake. I-attach lamang ang hiniling.",
+    "uploadSuccessMessage": "Salamat — natanggap na ang iyong mga dokumento at ligtas na naipadala sa aming team. Makikipag-ugnayan kami para sa susunod na hakbang.",
+    "uploadErrorMessage": "May nangyaring problema sa pagpapadala ng iyong mga dokumento. Pakisubukang muli, o tawagan ang aming team.",
+    "uploadNotConfiguredMessage": "Hindi pa ganap na naka-set up ang online na pag-upload ng dokumento sa deployment na ito. Pakitawagan ang aming team para sa ligtas na paraan ng pagpapadala.",
+    "uploadInvalidEmailMessage": "Pakilagay ang wastong email address.",
+    "uploadMissingFieldsMessage": "Pakilagay ang iyong pangalan at email bago magsumite.",
+    "uploadNoFilesMessage": "Mag-attach ng hindi bababa sa isang dokumento.",
+    "uploadTooManyFilesMessage": "Mag-attach ng hindi hihigit sa 5 dokumento.",
+    "uploadFileTooLargeMessage": "Dapat na mas mababa sa 8MB ang bawat dokumento.",
+    "uploadTotalTooLargeMessage": "Ang kabuuang laki ng lahat ng dokumento ay dapat mas mababa sa 20MB.",
+    "uploadFileInvalidTypeMessage": "Mag-upload lamang ng PDF, Word, o imahe (JPG/PNG) files."
   },
   "ExpandedFaq": {
     "metaTitle": "Mga Tanong sa Family Services | Jacksonville at Duval",

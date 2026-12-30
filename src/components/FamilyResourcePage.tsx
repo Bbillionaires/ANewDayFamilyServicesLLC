@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { siteConfig } from "@/lib/siteConfig";
 import { faqJsonLd } from "@/lib/structuredData";
+import IntakeDocumentUploadForm from "./IntakeDocumentUploadForm";
 
 export type ResourceKey = "HomeStudy" | "Intake" | "ExpandedFaq" | "StaffTraining" | "Cancellation";
 type Section = { title: string; body: string; items?: string[] };
@@ -109,6 +110,7 @@ export default async function FamilyResourcePage({ locale, resource }: { locale:
                 )}
               </section>
             ))}
+            {resource === "Intake" && <IntakeDocumentUploadForm />}
             {faqs.length > 0 && (
               <section className="space-y-3">
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(faqs)).replace(/</g, "\\u003c") }} />

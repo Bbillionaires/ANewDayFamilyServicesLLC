@@ -3,7 +3,22 @@
 ## Scope of this release
 Public information pages for S.A.F.E. home study inquiries, intake (document preparation and secure-delivery instructions), FAQ, staff training and a proposed balanced cancellation policy. Existing Next.js + next-intl (English/Spanish/Tagalog) and the existing Google Calendar booking link are retained.
 
-**No upload endpoint, new vendor account, secrets, live storage, patient record, payment integration, or API was created.** The booking page was observed on 2026-12-29 to offer real 30-minute Google Meet appointments, with meeting information supplied after a booking. No test booking was made. The site links to that existing schedule; it does not pass any case record to Calendar. Confirm that the schedule is the designated intake schedule and configure minimal booking fields, separate caregiver intake as appropriate, email verification/reminders if supported, and no recording by default. Use neutral calendar event titles and don't put case details in invitations.
+**No new vendor account, secrets, live storage, patient record, payment integration, or new API was created.** The booking page was observed on 2026-12-29 to offer real 30-minute Google Meet appointments, with meeting information supplied after a booking. No test booking was made. The site links to that existing schedule; it does not pass any case record to Calendar. Confirm that the schedule is the designated intake schedule and configure minimal booking fields, separate caregiver intake as appropriate, email verification/reminders if supported, and no recording by default. Use neutral calendar event titles and don't put case details in invitations.
+
+**Update (2026-12-30): a lightweight document upload endpoint was added**, at the owner's request, on `/intake`. This is deliberately **not** the case-specific upload portal described below — see "Document upload — lightweight, as implemented" for exactly what it does and does not cover, and whether it's sufficient for your compliance obligations.
+
+## Document upload — lightweight, as implemented
+`src/app/api/intake-documents/route.ts` + `src/components/IntakeDocumentUploadForm.tsx`, reusing the same [Resend](https://resend.com) account that powers the Careers form.
+
+What it does: a visitor fills in name/email/phone/general referral type/notes and attaches up to 5 files (PDF, Word, or JPG/PNG; 8MB per file, 20MB total). The server validates file count, size, declared MIME type, **and** checks each file's magic-byte signature (so a renamed/relabeled file is rejected even if the browser reported a different type). On success, the files are emailed as attachments to `INTAKE_NOTIFICATION_EMAIL` via Resend, with the submitter's address set as `replyTo`. Nothing is written to disk or a database — the only place the documents land is that inbox. Same graceful-fallback pattern as the rest of the site: without `RESEND_API_KEY` configured, the form tells visitors to call instead of silently failing.
+
+What it does **not** do, compared to the "recommended next phase" portal below:
+- No per-case access control, authentication, or audit log — anyone with the staff inbox can see every submission, same as if a client emailed documents directly.
+- No malware/antivirus scanning beyond the file-type checks above.
+- No encrypted long-term storage, retention policy, or legal-hold process — documents live wherever the destination mailbox retains email (standard Gmail/Workspace retention), not in a dedicated, access-logged store.
+- No identity verification beyond the submitter's own typed name/email.
+
+In short: this trades the "please don't email us documents" problem for "ok, email us documents, but through a form with basic file-type/size checks and no raw email client needed." It is **not** more confidential than a client emailing the business directly — the destination is still an inbox. If/when real volumes of sensitive case documents (court orders, medical records, financial records, children's information) are expected, revisit the Supabase-based portal below, which adds per-case access control, audit logging, and proper retention — none of which this lightweight version provides.
 
 ## Florida and Duval launch gates
 - Verify the individual SAFE practitioner certificate and separate SAFE Supervisor certification, current status, authorized scope and supervisor arrangements. The SAFE method belongs to Consortium for Children. Do not republish restricted SAFE tools/questionnaires.

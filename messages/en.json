@@ -434,7 +434,7 @@
     "sections": [
       {
         "title": "1. Request your secure document instructions",
-        "body": "Call or send a general inquiry. Our team will tell you which documents are required and how to provide them through an approved, case-specific secure channel. Do not attach court orders, medical records, children’s information, ID numbers or financial records to regular email. There is no public upload form on this website."
+        "body": "Call or send a general inquiry, or upload your documents securely below. Do not attach court orders, medical records, children’s information, ID numbers or financial records to regular email — use the secure upload form on this page instead, or ask our team for alternate delivery instructions."
       },
       {
         "title": "2. Prepare your intake documents",
@@ -459,7 +459,37 @@
         ]
       }
     ],
-    "notice": "For immediate danger call 911. For suspected child abuse, abandonment or neglect in Florida, contact the Florida Abuse Hotline at 1-800-962-2873. This website is not an emergency service."
+    "notice": "For immediate danger call 911. For suspected child abuse, abandonment or neglect in Florida, contact the Florida Abuse Hotline at 1-800-962-2873. This website is not an emergency service.",
+    "uploadTitle": "Upload your documents",
+    "uploadIntro": "Already know what's needed? Attach your documents below instead of sending them by email.",
+    "nameLabel": "Full name",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "referralTypeLabel": "What is this for?",
+    "referralTypePlaceholder": "Select one",
+    "referralTypeOptions": [
+      "Court-ordered visitation",
+      "DCF referral",
+      "Private or custody agreement",
+      "S.A.F.E. home study inquiry",
+      "Other"
+    ],
+    "notesLabel": "Notes (general information only — please don't include sensitive details here; attach them as documents instead)",
+    "documentsLabel": "Documents (PDF, Word, or image files — up to 5 files, 8MB each)",
+    "uploadSubmit": "Upload Documents",
+    "uploadSubmitting": "Uploading…",
+    "requiredNote": "Fields marked * are required.",
+    "uploadConsentNote": "By submitting, you consent to A New Day Family Services LLC using this information and these documents to process your intake. Only attach what has been requested.",
+    "uploadSuccessMessage": "Thank you — your documents have been received and sent securely to our team. We'll be in touch with next steps.",
+    "uploadErrorMessage": "Something went wrong sending your documents. Please try again, or call our team.",
+    "uploadNotConfiguredMessage": "Online document upload isn't fully set up on this deployment yet. Please call our team for secure delivery instructions.",
+    "uploadInvalidEmailMessage": "Please enter a valid email address.",
+    "uploadMissingFieldsMessage": "Please fill in your name and email before submitting.",
+    "uploadNoFilesMessage": "Please attach at least one document.",
+    "uploadTooManyFilesMessage": "Please attach no more than 5 documents.",
+    "uploadFileTooLargeMessage": "Each document must be under 8MB.",
+    "uploadTotalTooLargeMessage": "The total size of all documents must be under 20MB.",
+    "uploadFileInvalidTypeMessage": "Please upload PDF, Word, or image (JPG/PNG) files only."
   },
   "ExpandedFaq": {
     "metaTitle": "Family Services FAQ | Jacksonville & Duval County",

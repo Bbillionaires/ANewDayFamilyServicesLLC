@@ -32,6 +32,7 @@ export default async function HomePage({
   const tValues = await getTranslations("CoreValues");
   const tServices = await getTranslations("ServicesData");
   const tFaqs = await getTranslations("Faqs");
+  const resourceLabels = await getTranslations("ResourceLabels");
 
   const trustSignals = t.raw("trustSignals") as string[];
   const coreValues = tValues.raw("items") as { name: string; description: string }[];
@@ -149,11 +150,12 @@ export default async function HomePage({
           <h2 className="mt-2 font-display text-3xl font-bold text-harbor-900 sm:text-4xl">
             {t("offerTitle")}
           </h2>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (
               <div key={service.slug} className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-harbor-100">
                 <h3 className="font-display text-lg font-semibold text-harbor-900">{service.name}</h3>
                 <p className="mt-2 text-sm text-harbor-600">{service.summary}</p>
+                {service.slug === "safe-home-study" && <Link href="/safe-home-study" className="mt-4 inline-block text-sm font-semibold text-harbor-800 underline">{resourceLabels("HomeStudy")}</Link>}
               </div>
             ))}
           </div>
@@ -181,7 +183,7 @@ export default async function HomePage({
       <section className="container-page py-16 sm:py-24">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd()) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(faqs)).replace(/</g, "\\u003c") }}
         />
         <p className="section-label">{tFaqs("sectionLabel")}</p>
         <h2 className="mt-2 font-display text-3xl font-bold text-harbor-900 sm:text-4xl">
@@ -195,6 +197,7 @@ export default async function HomePage({
             </div>
           ))}
         </div>
+        <Link href="/faq" className="mt-8 inline-block font-semibold text-harbor-800 underline">{resourceLabels("ExpandedFaq")}</Link>
       </section>
 
       <section className="bg-harbor-950 py-16 text-white sm:py-24">
@@ -202,8 +205,8 @@ export default async function HomePage({
           <h2 className="font-display text-3xl font-bold sm:text-4xl">{t("ctaTitle")}</h2>
           <p className="mx-auto mt-4 max-w-2xl text-harbor-200">{t("ctaBody")}</p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link href="/services" className="btn-primary">
-              {t("getStarted")}
+            <Link href="/intake" className="btn-primary">
+              {resourceLabels("startIntake")}
             </Link>
             <Link href="/community-resources" className="btn-secondary bg-transparent text-white hover:bg-white/10">
               {t("browseResources")}

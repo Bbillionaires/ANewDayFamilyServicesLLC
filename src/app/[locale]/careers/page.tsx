@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { Link } from "@/i18n/navigation";
 import { siteConfig } from "@/lib/siteConfig";
 import CareerApplicationForm from "@/components/CareerApplicationForm";
 
@@ -29,6 +30,7 @@ export default async function CareersPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("CareersPage");
+  const labels = await getTranslations("ResourceLabels");
 
   const whyItems = t.raw("whyItems") as string[];
 
@@ -56,6 +58,7 @@ export default async function CareersPage({
             <p className="max-w-3xl text-lg text-harbor-700">
               {t("intro", { serviceArea: siteConfig.serviceArea })}
             </p>
+            <Link href="/staff-training" className="mt-6 inline-block font-semibold text-harbor-800 underline">{labels("StaffTraining")}</Link>
             <div className="mt-10">
               <CareerApplicationForm />
             </div>

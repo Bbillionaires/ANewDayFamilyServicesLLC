@@ -113,3 +113,7 @@ npm run dev
 ```
 
 Open `http://localhost:3000`.
+
+## Family intake resource expansion
+
+New pages: `/safe-home-study`, `/intake`, `/faq`, `/staff-training`, and `/cancellation-policy`. Home study is inquiries only pending verification of the required SAFE credentials and Florida/referral authorization. The existing Google Meet schedule is used for virtual intake; there is no new video API. The public intake page explains how to contact the team for case-specific secure delivery, and intentionally does not accept uploads until a vetted portal is configured. See [intake launch plan](docs/intake-launch-plan.md) before enabling uploads, adopting the cancellation policy, or advertising formal SAFE home studies.

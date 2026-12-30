@@ -5,6 +5,7 @@ import { siteConfig } from "@/lib/siteConfig";
 export default function Footer() {
   const t = useTranslations("Footer");
   const tNav = useTranslations("Nav");
+  const labels = useTranslations("ResourceLabels");
 
   return (
     <footer className="border-t border-harbor-100 bg-harbor-950 text-harbor-100">
@@ -18,6 +19,12 @@ export default function Footer() {
           <p className="text-xs font-semibold uppercase tracking-wide text-harbor-400">{t("explore")}</p>
           <ul className="mt-3 space-y-2 text-sm">
             <li><Link href="/services" className="hover:text-dawn-300">{tNav("services")}</Link></li>
+            <li><Link href="/safe-home-study" className="hover:text-dawn-300">{labels("HomeStudy")}</Link></li>
+            <li><Link href="/intake" className="hover:text-dawn-300">{labels("Intake")}</Link></li>
+            <li><Link href="/faq" className="hover:text-dawn-300">{labels("ExpandedFaq")}</Link></li>
+            <li><Link href="/staff-training" className="hover:text-dawn-300">{labels("StaffTraining")}</Link></li>
+            <li><Link href="/cancellation-policy" className="hover:text-dawn-300">{labels("Cancellation")}</Link></li>
+            <li><Link href="/booking" className="hover:text-dawn-300">{tNav("booking")}</Link></li>
             <li><Link href="/about" className="hover:text-dawn-300">{tNav("about")}</Link></li>
             <li><Link href="/community-resources" className="hover:text-dawn-300">{tNav("communityResources")}</Link></li>
             <li><Link href="/careers" className="hover:text-dawn-300">{tNav("careers")}</Link></li>

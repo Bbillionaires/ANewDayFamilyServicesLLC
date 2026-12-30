@@ -8,6 +8,7 @@ import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Navbar() {
   const t = useTranslations("Nav");
+  const labels = useTranslations("ResourceLabels");
   const [open, setOpen] = useState(false);
 
   const links = [
@@ -17,6 +18,8 @@ export default function Navbar() {
     { href: "/community-resources", label: t("communityResources") },
     { href: "/careers", label: t("careers") },
     { href: "/booking", label: t("booking") },
+    { href: "/faq", label: labels("ExpandedFaq") },
+    { href: "/intake", label: labels("startIntake") },
     { href: "/donate", label: t("donate") },
   ];
 
@@ -27,8 +30,8 @@ export default function Navbar() {
           {siteConfig.shortName}
         </Link>
 
-        <div className="hidden items-center gap-6 md:flex">
-          {links.slice(0, 6).map((link) => (
+        <div className="hidden items-center gap-4 xl:flex">
+          {links.filter(link => !["/intake", "/donate", "/"].includes(link.href)).map((link) => (
             <Link
               key={link.href}
               href={link.href}
@@ -37,13 +40,14 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
+          <Link href="/donate" className="text-sm font-medium text-harbor-700 hover:text-dawn-600">{t("donate")}</Link>
           <LanguageSwitcher />
-          <Link href="/donate" className="btn-primary">
-            {t("donate")}
+          <Link href="/intake" className="btn-primary whitespace-nowrap">
+            {labels("startIntake")}
           </Link>
         </div>
 
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-2 xl:hidden">
           <LanguageSwitcher />
           <button
             type="button"
@@ -59,7 +63,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div className="border-t border-harbor-100 bg-white md:hidden">
+        <div className="border-t border-harbor-100 bg-white xl:hidden">
           <div className="container-page flex flex-col gap-4 py-4">
             {links.map((link) => (
               <Link

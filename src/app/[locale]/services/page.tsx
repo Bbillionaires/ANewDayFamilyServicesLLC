@@ -30,6 +30,7 @@ export default async function ServicesPage({
   setRequestLocale(locale);
   const t = await getTranslations("ServicesPage");
   const tServices = await getTranslations("ServicesData");
+  const labels = await getTranslations("ResourceLabels");
 
   const services = tServices.raw("items") as { slug: string; name: string; summary: string }[];
   const referralSources = t.raw("referralSources") as string[];
@@ -63,6 +64,7 @@ export default async function ServicesPage({
             <div key={service.slug} id={service.slug} className="rounded-2xl border border-harbor-100 p-8 shadow-sm">
               <h2 className="font-display text-xl font-semibold text-harbor-900">{service.name}</h2>
               <p className="mt-3 text-harbor-600">{service.summary}</p>
+              {service.slug === "safe-home-study" && <Link href="/safe-home-study" className="mt-4 inline-block font-semibold text-harbor-800 underline">{labels("HomeStudy")}</Link>}
             </div>
           ))}
         </div>
@@ -95,6 +97,7 @@ export default async function ServicesPage({
           </div>
         </div>
 
+        <div className="mt-10 flex flex-wrap gap-3"><Link href="/intake" className="btn-primary">{labels("startIntake")}</Link><Link href="/faq" className="btn-secondary">{labels("ExpandedFaq")}</Link></div>
         <div className="mt-20 rounded-2xl bg-sunrise p-10 text-center text-white">
           <h2 className="font-display text-2xl font-bold">{t("cantCoverTitle")}</h2>
           <p className="mx-auto mt-3 max-w-xl text-white/90">{t("cantCoverBody")}</p>

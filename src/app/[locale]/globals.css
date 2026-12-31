@@ -26,3 +26,28 @@ body {
 .section-label {
   @apply text-xs font-semibold uppercase tracking-[0.2em] text-dawn-600;
 }
+
+@keyframes site-title-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+.site-title-shimmer {
+  background-image: linear-gradient(90deg, #38bdf8, #7dd3fc, #facc15, #7dd3fc, #38bdf8);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: site-title-shimmer 6s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-title-shimmer {
+    animation: none;
+    background-position: 50% 50%;
+  }
+}
